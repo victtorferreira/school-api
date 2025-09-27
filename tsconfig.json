@@ -1,0 +1,19 @@
+{
+  "extends": "@adonisjs/tsconfig/tsconfig.app.json",
+  "compilerOptions": {
+    "rootDir": "./",
+    "outDir": "./build",
+    "strict": true,
+    "exactOptionalPropertyTypes": false
+  },
+  "include": [
+    "**/*",
+    "types/**/*",    // ✅ Incluir pasta types
+    "contracts/**/*" // ✅ Incluir pasta contracts
+  ],
+  "exclude": [
+    "node_modules",
+    "build",
+    "tmp"
+  ]
+}
